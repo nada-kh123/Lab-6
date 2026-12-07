@@ -17,7 +17,7 @@ for attempt in range(40):
     try:
         status, data = call('/health')
         break
-        except OSError:
+    except OSError:
         time.sleep(.25)
 else:
     raise SystemExit('FAIL: service did not start')
